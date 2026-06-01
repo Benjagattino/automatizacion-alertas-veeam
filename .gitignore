@@ -1,0 +1,12 @@
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# IDEs
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.bak
